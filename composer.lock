@@ -6314,16 +6314,16 @@
         },
         {
             "name": "tum/system-reporter",
-            "version": "v2.4.0",
+            "version": "v2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tum/system-reporter.git",
-                "reference": "d2e2a5c016b0116bab58a328ab4b8a9c0985da39"
+                "reference": "d3e0f7d015515404f1df2266993c4752612ed1c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tum/system-reporter/zipball/d2e2a5c016b0116bab58a328ab4b8a9c0985da39",
-                "reference": "d2e2a5c016b0116bab58a328ab4b8a9c0985da39",
+                "url": "https://api.github.com/repos/tum/system-reporter/zipball/d3e0f7d015515404f1df2266993c4752612ed1c9",
+                "reference": "d3e0f7d015515404f1df2266993c4752612ed1c9",
                 "shasum": ""
             },
             "require": {
@@ -6372,10 +6372,10 @@
             ],
             "description": "Meldet System- und Patchstand einer Laravel-Anwendung (tum.system-report/v2) an das IT-Inventar des TUM IT-Portals. Läuft auf Shared Webhosting ohne Agent und ohne CI.",
             "support": {
-                "source": "https://github.com/tum/system-reporter/tree/v2.4.0",
+                "source": "https://github.com/tum/system-reporter/tree/v2.6.0",
                 "issues": "https://github.com/tum/system-reporter/issues"
             },
-            "time": "2026-11-27T14:49:35+00:00"
+            "time": "2026-12-11T20:29:18+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
